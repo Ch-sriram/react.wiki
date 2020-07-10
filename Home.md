@@ -1,2 +1,2 @@
-# React: Proof of Concept
+## React: Proof of Concept
 These are my notes on React as a front-end library. In these notes (which I refer whenever I need) I've written about some important core concepts in React. Please feel free to go through this wiki if you find any concept related to react.
